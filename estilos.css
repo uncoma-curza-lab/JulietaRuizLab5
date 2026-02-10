@@ -1,0 +1,300 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+
+  body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Montserrat', sans-serif;
+    padding-top: 200px; 
+    min-height: 100vh; 
+}
+
+header{
+    background:  #076ac7;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    color: white;
+    text-align: center;
+    padding: 0.5px 0;
+    /* z-index: 1000; */
+
+}
+
+
+nav {
+    background: #afaeae;
+    padding: 10px;
+    text-align: center;
+    position: relative;
+   
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: white;
+}
+nav a:hover{
+    text-decoration: underline;
+    color:#076ac7;
+}
+
+main {
+    flex: 1; 
+    padding: 20px;
+}
+/* ACERCA DE */
+
+/* ACERCA DE */
+.bio {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 15px;
+    background-color: white;
+}
+
+
+.bio-contenido {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.sticky-externo {
+    position: sticky;
+    top: 122px; 
+    background-color: white;
+    font-weight: bold;
+    padding: 15px 0;
+    margin: 0;
+    z-index: 10;
+    border-bottom: 2px solid #076ac7;
+    width: 100%;
+}
+
+.contenido-fila {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    margin-top: 20px; 
+}
+
+
+.texto {
+    flex: 1;
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#btnLeerMas {
+    align-self: flex-start;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #076ac7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: auto;
+}
+
+#btnLeerMas:hover {
+    background-color: #0655a5;
+}
+
+.bio-completa {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+    margin: 0;
+    padding: 0;
+}
+
+.bio-completa.mostrar {
+    max-height: 500px;
+    opacity: 1;
+    padding: 15px;
+    border-left: 3px solid #076ac7;
+    background-color: #f9f9f9;
+    margin: 15px 0;
+}
+
+.foto {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.yo {
+    width: 140px;
+    height: auto;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+footer {
+    background:  #076ac7;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    margin-top: auto; 
+}
+
+/******************* PAGINA DE CONTACTO *****************************/
+
+/* CONTENEDOR DEL FORMULARIO Y TABLA */
+.formulario-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 20px;
+}
+
+/* FORMULARIO */
+.formulario-container form {
+    width: 100%;
+    max-width: 500px; 
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+/* INPUTS Y TEXTAREA */
+.formulario-container form input,
+.formulario-container form textarea,
+.formulario-container form input[list] {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+.formulario-container form input::placeholder {
+    color: #aaa;
+}
+
+/* FIELDSET */
+.formulario-container form fieldset {
+    border: 1px solid #666;
+    padding: 10px 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+/* RADIO Y CHECKBOX */
+.radio{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+/* RADIO Y CHECKBOX */
+.formulario-container form .radio .opcion {
+    display: inline-flex;
+    align-items: center;
+    flex-direction: column;
+   
+}
+
+.check{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.check .opcion{
+    display: flex;
+    justify-content:center ;
+ 
+}
+
+.formulario-container form .opcion input {
+    margin-right: 5px;
+}
+
+/* BOTÓN */
+.formulario-container form button {
+    padding: 10px 20px;
+    background-color:  #076ac7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.formulario-container form button:hover {
+    background-color: #076ac7;
+}
+
+/* TABLA */
+.formulario-container table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.formulario-container table th {
+    background-color: #076ac7;
+    color: white;
+    text-align: left;
+}
+
+.formulario-container table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.formulario-container table tr:hover {
+    background-color: #e6e6e6;
+}
+
+
+.titulo-animado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-curza {
+    width: 50px;
+    animation: giro 2s ease-in-out forwards;
+}
+
+@keyframes giro {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(360deg);
+    }
+}
+
+.volver-arriba {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #076ac7;
+    color: white;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+}
