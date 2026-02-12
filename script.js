@@ -1,3 +1,13 @@
+const inputs = document.querySelectorAll("input")
+
+inputs.forEach(input=>{
+  input.addEventListener("input",()=>{
+    input.reportValidity();
+  })
+})
+
+
+
 // Campos simples
 const campos = [
   "nombre",
